@@ -1,0 +1,6 @@
+__pycache__
+.idea
+.env
+/migrations/
+/app/config
+food-delivery.drawio
